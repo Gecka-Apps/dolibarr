@@ -1,0 +1,5 @@
+# Dolibarr language file - Source file is en_US - products
+ProductVatMassChange=Changement TGC en masse
+ProductVatMassChangeDesc=Cette page permet de modifier les taux de TGC définis sur <b><u>TOUS</u></b> les produits ou services d'une valeur vers une autre. Attention, la modification est réalisée en masse sur toute la base de donnée.
+UpdateVAT=Mettre à jour la TGC
+VATRateForSupplierProduct=Taux TGC (pour ce produit/fournisseur)
