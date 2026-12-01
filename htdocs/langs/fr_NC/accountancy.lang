@@ -1,0 +1,9 @@
+# Dolibarr language file - Source file is en_US - accountancy
+MainAccountForVatPaymentNotDefined=Compte comptable général pour les paiements de TGC non défini dans la configuration
+AccountancyAreaDescVat=Étape %s : Définissez les comptes comptables de chaque taux de TGC utilisé. Pour cela, suivez le menu suivant %s.
+MenuVatAccounts=Comptes TGC
+ACCOUNTING_ACCOUNT_CUSTOMER_DEPOSIT_FOR_VAT=Compte (du plan comptable) à utiliser comme compte par défaut pour la TGC sur le dépôt client utilisé dans les reliaisons
+VATAccountNotDefined=Compte de la TGC non défini
+AccountingAccountForSalesTaxAreDefinedInto=Remarque: Le compte comptable pour la TGC est défini dans le menu <b> %s </b> - <b> %s </b>
+ACCOUNTING_FORCE_ENABLE_VAT_REVERSE_CHARGE=Activer la gestion de l'autoliquidation de la TGC sur les achats fournisseurs
+DefaultBindingDesc=Cette page peut être utilisée pour définir un compte par défaut à utiliser pour lier les enregistrements métiers avec un compte, comme le paiement des salaires, les dons, les charges sociales et fiscales et la TGC, lorsque aucun compte spécifique n'a déjà été défini.
